@@ -1,0 +1,95 @@
+/* Glassmorphism Utilities */
+.glass-panel {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* FullCalendar Overrides for Dark Mode */
+:root {
+    --fc-border-color: rgba(255, 255, 255, 0.08);
+    --fc-button-bg-color: rgba(34, 197, 94, 0.2);
+    --fc-button-border-color: transparent;
+    --fc-button-text-color: #4ade80;
+    --fc-button-hover-bg-color: rgba(34, 197, 94, 0.3);
+    --fc-button-hover-border-color: transparent;
+    --fc-button-active-bg-color: rgba(34, 197, 94, 0.4);
+    --fc-button-active-border-color: transparent;
+    
+    --fc-today-bg-color: rgba(34, 197, 94, 0.05);
+    --fc-neutral-bg-color: rgba(255,255,255, 0.05); /* header cells */
+    --fc-list-event-hover-bg-color: rgba(255,255,255, 0.05);
+}
+
+.fc-theme-standard td, .fc-theme-standard th {
+    border-color: var(--fc-border-color) !important;
+}
+
+.fc-col-header-cell-cushion {
+    color: #94a3b8; /* text-slate-400 */
+    font-weight: 500;
+    padding: 12px 0 !important;
+}
+
+.fc-daygrid-day-number {
+    color: #cbd5e1; /* text-slate-300 */
+    font-weight: 300;
+}
+
+.fc-toolbar-title {
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+    color: #fff;
+}
+
+/* Event Styling */
+.fc-event {
+    cursor: pointer;
+    border: none;
+    padding: 2px 4px;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    transition: filter 0.2s;
+}
+
+.fc-event:hover {
+    filter: brightness(1.1);
+}
+
+/* Type-based event colors (will be set dynamically, but defaults here) */
+.event-water { background-color: rgba(59, 130, 246, 0.2) !important; color: #60a5fa !important; border-left: 3px solid #3b82f6 !important; }
+.event-trim { background-color: rgba(234, 179, 8, 0.2) !important; color: #facc15 !important; border-left: 3px solid #eab308 !important; }
+.event-harvest { background-color: rgba(34, 197, 94, 0.2) !important; color: #4ade80 !important; border-left: 3px solid #22c55e !important; }
+.event-plant { background-color: rgba(168, 85, 247, 0.2) !important; color: #c084fc !important; border-left: 3px solid #a855f7 !important; }
+
+/* Modal Animation */
+.modal-show {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    display: flex !important;
+}
+
+.modal-content-show {
+    transform: scale(1) !important;
+}
